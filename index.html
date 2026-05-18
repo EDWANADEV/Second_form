@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire2</title>
+</head>
+<body>
+    <style>
+        *{
+           box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        body{
+             margin: 0;
+            padding: 0;
+        }
+        .main{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            background: rgb(163, 160, 160);
+        }
+        .left{
+            background: rgb(25, 21, 128);
+            height: 100vh;
+            width: 50%;
+            color: white;
+            margin-right: 195px;
+        }
+        img{
+            position: center;
+            width: 85px;
+            height: 65px;
+            margin: 30px;
+            margin-left: 175px;
+            margin-top: 60px;
+        }
+        .title{
+            margin-top: 40px;
+            margin-left: 55px;
+        }
+        .texte{
+            margin-top: 50px;
+            margin-left: 55px;
+        }
+        .formulaire{
+            background: white;
+            height: 75vh;
+            width: 70vh;
+            top: 0;
+            border-radius: 15px;
+        }
+        .formulaire .top{
+            margin-top: 80px;
+            margin-bottom: 60px;
+          margin-right: 55px;
+            color: black;
+            text-align: center;
+        }
+        form{
+            margin-left: 5px;
+        }
+        form input{
+            width:65%;
+            height: 30px;
+            border: 1px solid ;
+            margin-top: 25px;
+            border-radius: 5px;
+            margin-left: 65px;
+        }
+        label{
+       color: black;
+       margin-left: 65px;
+        }
+        button{
+            width: 250px;
+            height: 30px;
+            text-align: center;
+            color: white;
+            background:  rgb(25, 21, 128);;
+            border: none;
+            margin-top: 30px;
+            border-radius: 8px;
+           margin-left: 75px;
+        }
+        h3{
+            margin-top: 40px;
+            text-align: center;
+        }.figure0{
+            display: grid;
+           grid-template-columns: repeat(15,1fr);
+           gap: 0px;
+           margin-top: 45px;
+        }
+        @media (max-width:680px){
+            .main{
+                grid-template-columns: 1fr;
+                display: grid;
+
+            }
+            .left{
+             margin: 0;
+             padding: 0;
+             width: 100%;   
+            }
+        }
+        .figure{
+            content: "";
+            border: 3px solid white;
+            height: 2px;
+            width: 3px;
+            border-radius: 15px;
+            margin-left: 55px;
+        }
+    </style>
+    <div class="main">
+        <div class="left">
+            <div class="img">
+                <img src="R.jpg" alt="">
+            </div>
+            <div class="title">
+                <h2><b>Bienvenue dans notre <br> systême de pointage!</b></h2>
+            </div>
+            <div class="texte">
+                <p>"Connectez-vous pour suivre vos <br>
+                    heures de présence et accéder à <br>
+                    votre espace personnel."
+                </p>
+            </div>
+            <div class="figure0">
+                <div class="figure"></div>
+                <div class="figure"></div>
+                <div class="figure"></div>
+                <div class="figure"></div>
+                <div class="figure"></div>
+                <div class="figure"></div>
+            </div>
+        </div>
+        <div class="ritgh">
+            <div class="formulaire">
+                <div class="top">
+                    <h2>Connexion</h2>
+                </div>
+                <form action="">
+                    <label for="">Email</label><br>
+                    <input type="email" placeholder="Entrer votre Email"><br><br>
+                    <label for="">Mot de passe</label><br>
+                    <input type="password" placeholder="Entrez Votre mot de passe">
+                    <h3>Mot de passe oublié?</h3>
+                    <button>Se connecter</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
